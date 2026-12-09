@@ -1,0 +1,105 @@
+{
+"_about": "English for the memory-card and system messages (tools/msgfix.py). Japanese in _ja.",
+"388600": [
+ {"recs": [0, 1, 2], "en": "Select a |MEMORY CARD slot|.", "_ja": "MEMORY CARD 差込口を選択して下さい"},
+ {"recs": [3, 4, 5, 6], "en": "MEMORY CARD slot| 1"},
+ {"recs": [7, 8, 9, 10], "en": "MEMORY CARD slot| 2"}],
+"3886C0": [
+ {"recs": [0, 1], "en": "Checking|...", "_ja": "チェックしています"},
+ {"recs": [2], "lines": ["Do not turn off or reset the PlayStation 2,", "and do not insert or remove the MEMORY CARD", "(8MB) (for PlayStation 2) or the controllers."]}],
+"388700": [
+ {"recs": [0, 1, 2], "en": "Creating| save data|...", "_ja": "セーブデータを作成しています"},
+ {"recs": [3], "lines": ["Do not turn off or reset the PlayStation 2,", "and do not insert or remove the MEMORY CARD", "(8MB) (for PlayStation 2) or the controllers."]}],
+"388750": [
+ {"recs": [0, 1, 2], "en": "Erasing| save data|...", "_ja": "セーブデータを消去しています"},
+ {"recs": [3], "lines": ["Do not turn off or reset the PlayStation 2,", "and do not insert or remove the MEMORY CARD", "(8MB) (for PlayStation 2) or the controllers."]}],
+"3887A0": [
+ {"recs": [0, 1], "en": "Deleting|...", "_ja": "削除しています"},
+ {"recs": [2], "lines": ["Do not turn off or reset the PlayStation 2,", "and do not insert or remove the MEMORY CARD", "(8MB) (for PlayStation 2) or the controllers."]}],
+"3887E0": [
+ {"recs": [0, 1], "en": "Formatting|...", "_ja": "フォーマットしています"},
+ {"recs": [2], "lines": ["Do not turn off or reset the PlayStation 2,", "and do not insert or remove the MEMORY CARD", "(8MB) (for PlayStation 2) or the controllers."]}],
+"388820": [
+ {"recs": [0, 1], "en": "Loading|...", "_ja": "ロードしています"},
+ {"recs": [2], "lines": ["Do not turn off or reset the PlayStation 2,", "and do not insert or remove the MEMORY CARD", "(8MB) (for PlayStation 2) or the controllers."]}],
+"388860": [
+ {"recs": [0, 1, 2], "en": "No |MEMORY CARD (8MB) (for PlayStation 2)", "_ja": "\"PlayStation 2\"専用メモリーカード(8MB)が"},
+ {"recs": [3, 4, 5, 6, 7, 8], "en": "is inserted in |MEMORY CARD slot| {6}|.", "_ja": "MEMORY CARD slot N に差し込まれていません"},
+ {"recs": [9, 10, 11], "en": "Stop saving|?", "_ja": "セーブを終了しますか?"}],
+"388910": [
+ {"recs": [0, 1, 2, 3], "en": "Create| save data|?", "_ja": "セーブデータを作成しますか?"}],
+"388960": [
+ {"recs": [0, 1], "en": "Save data already exists|.", "_ja": "セーブデータがあります"},
+ {"recs": [2, 3, 4], "en": "Overwrite it|?", "_ja": "上書きしますか?"}],
+"3889C0": [
+ {"recs": [0, 1, 2, 3, 4], "en": "Erase this| save data|?", "_ja": "このセーブデータを消去しますか?"}],
+"388A20": [
+ {"recs": [0, 1, 2], "en": "Saving| failed.", "_ja": "セーブに失敗しました"},
+ {"recs": [3, 4, 5], "en": "Stop saving|?"}],
+"388A80": [
+ {"recs": [0, 1, 2], "en": "Deleting| failed.", "_ja": "削除に失敗しました"},
+ {"recs": [3, 4, 5], "en": "Stop saving|?"}],
+"388AE0": [
+ {"recs": [0, 1, 2], "en": "Erasing| failed.", "_ja": "消去に失敗しました"},
+ {"recs": [3, 4, 5], "en": "Stop saving|?"}],
+"388B40": [
+ {"recs": [0, 1, 2], "en": "Formatting| failed.", "_ja": "フォーマットに失敗しました"},
+ {"recs": [3, 4, 5], "en": "Stop saving|?"}],
+"388BA0": [
+ {"recs": [0, 1, 2], "en": "The |MEMORY CARD (8MB) (for PlayStation 2)", "_ja": "\"PlayStation 2\"専用メモリーカード(8MB)は"},
+ {"recs": [3, 4], "en": "does not have enough free space.", "_ja": "空き容量が不足しています"},
+ {"recs": [5], "en": "To create save data,", "_ja": "セーブデータを作成するには"},
+ {"recs": [6, 7, 8, 9], "en": "{6}{7}{8} KB or more of free space is needed.", "_ja": "NNN KB以上の空き容量が必要です"},
+ {"recs": [10, 11, 12], "en": "Stop saving|?"}],
+"388C70": [
+ {"recs": [0, 1, 2], "en": "This game's save data", "_ja": "このゲームのセーブデータが"},
+ {"recs": [3], "en": "may be damaged.", "_ja": "壊れている可能性があります"},
+ {"recs": [4, 5], "en": "To create new save data,", "_ja": "新たにセーブデータを作成するには"},
+ {"recs": [6], "en": "the damaged data must be deleted.", "_ja": "破損したデータを削除する必要があります"},
+ {"recs": [7, 8, 9], "en": "Delete it|?", "_ja": "削除しますか?"}],
+"388D00": [
+ {"recs": [0, 1, 2], "en": "The |MEMORY CARD (8MB) (for PlayStation 2)"},
+ {"recs": [3, 4], "en": "is not formatted.", "_ja": "フォーマットされていません"},
+ {"recs": [5, 6, 7], "en": "Format it|?", "_ja": "フォーマットしますか?"}],
+"388D80": [
+ {"recs": [0, 1, 2], "en": "No |MEMORY CARD (8MB) (for PlayStation 2)"},
+ {"recs": [3, 4, 5, 6, 7, 8], "en": "is inserted in |MEMORY CARD slot| {6}|."}],
+"388E10": [
+ {"recs": [0, 1, 2], "en": "No| save data| found.", "_ja": "セーブデータが見つかりません"}],
+"388E50": [
+ {"recs": [0, 1, 2], "en": "This game's save data"},
+ {"recs": [3], "en": "may be damaged."}],
+"388EA0": [
+ {"recs": [0, 1, 2, 3, 4], "en": "Load this| save data|?", "_ja": "このセーブデータをロードしますか?"}],
+"388F00": [
+ {"recs": [0, 1, 2], "en": "Loading| failed.", "_ja": "ロードに失敗しました"}],
+"388F40": [
+ {"recs": [0, 1, 2], "en": "The| save data| is damaged.", "_ja": "セーブデータが壊れています"}],
+"388F80": [
+ {"recs": [0, 1, 2], "en": "The |MEMORY CARD (8MB) (for PlayStation 2)"},
+ {"recs": [3, 4], "en": "does not have enough free space."},
+ {"recs": [5], "en": "To create save data,"},
+ {"recs": [6, 7, 8, 9], "en": "{6}{7}{8} KB or more of free space is needed."},
+ {"recs": [10, 11], "en": "Start anyway|?", "_ja": "このままで開始しますか?"}],
+"389040": [
+ {"recs": [0, 1, 2], "en": "No |MEMORY CARD (8MB) (for PlayStation 2)"},
+ {"recs": [3], "en": "is inserted.", "_ja": "差し込まれていません"},
+ {"recs": [4], "en": "To create save data,"},
+ {"recs": [5, 6, 7, 8], "en": "{5}{6}{7} KB or more of free space is needed."},
+ {"recs": [9, 10], "en": "Start anyway|?"}],
+"code:case0": [
+ {"recs": [0, 1], "en": "If you change the settings,", "_ja": "設定を変更すると"},
+ {"recs": [2], "en": "the current data will be lost.", "_ja": "現在のデータは失われますが"},
+ {"recs": [3, 4], "en": "Is that OK|?", "_ja": "よろしいですか?"}],
+"code:case1": [
+ {"recs": [0, 1, 2], "en": "Change the settings|?", "_ja": "設定を変更しますか?"}],
+"code:case2": [
+ {"recs": [0, 1, 2, 3], "en": "Discard the setting changes?", "_ja": "設定の変更を破棄しますか?"}],
+"code:case3": [
+ {"recs": [0], "en": "If you quit without saving,", "_ja": "セーブせずに終了すると"},
+ {"recs": [1], "en": "the current data will be lost."},
+ {"recs": [2, 3], "en": "Is that OK|?"}],
+"code:button": [
+ {"recs": [0], "en": "Discard", "align": "left", "_ja": "破棄"},
+ {"recs": [1], "en": "Discard", "align": "left"}]
+}

@@ -1,0 +1,148 @@
+[
+ {
+  "txd": "TXD00002.DAT",
+  "tex": 2,
+  "note": "title screen: series line, our credit, copyright line",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     512,
+     64
+    ],
+    "clear": true
+   },
+   {
+    "text": "Winning Pachinko★Pachi-Slot Strategy Series Vol.9",
+    "box": [
+     0,
+     0,
+     312,
+     19
+    ],
+    "size": 15,
+    "font": "oblique",
+    "align": "left",
+    "outline": [
+     30,
+     30,
+     30,
+     140
+    ],
+    "ow": 1,
+    "runs": [
+     [
+      "Winning ",
+      [
+       195,
+       57,
+       51
+      ]
+     ],
+     [
+      "Pachinko",
+      [
+       253,
+       253,
+       253
+      ]
+     ],
+     [
+      "★",
+      [
+       195,
+       57,
+       51
+      ]
+     ],
+     [
+      "Pachi-Slot ",
+      [
+       253,
+       253,
+       253
+      ]
+     ],
+     [
+      "Strategy",
+      [
+       195,
+       57,
+       51
+      ]
+     ],
+     [
+      " Series Vol.9",
+      [
+       253,
+       253,
+       253
+      ]
+     ]
+    ]
+   },
+   {
+    "text": "Translation by shadwolf-labs",
+    "box": [
+     0,
+     22,
+     512,
+     36
+    ],
+    "size": 12,
+    "color": [
+     253,
+     253,
+     253
+    ],
+    "outline": [
+     152,
+     34,
+     71
+    ],
+    "ow": 1
+   },
+   {
+    "text": "©Leiji Matsumoto, Toei Animation ©SANKYO ©D3 PUBLISHER",
+    "box": [
+     4,
+     36,
+     508,
+     55
+    ],
+    "size": 16,
+    "color": [
+     253,
+     253,
+     253
+    ],
+    "outline": [
+     152,
+     34,
+     71
+    ],
+    "ow": 1
+   }
+  ]
+ },
+ {
+  "txd": "TXD00002.DAT",
+  "tex": 1,
+  "note": "title logo in English (tools/logogen.py makes the picture; user 2026-12-08)",
+  "ops": [
+   {
+    "fill": [
+     0,
+     0,
+     512,
+     256
+    ],
+    "clear": true
+   },
+   {
+    "image": "script/pictures/logo_en.png"
+   }
+  ]
+ }
+]

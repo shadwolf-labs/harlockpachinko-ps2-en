@@ -1,0 +1,2232 @@
+[
+{
+"txd": "TXD00000.DAT",
+"tex": 95,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“Just you wait!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 96,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“Here I go!!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 97,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“Got it!!!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 98,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“Where is it...”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 99,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“Is it coming?!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 100,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"clear": true
+},
+{
+"text": "“Pull yourself together!!!”",
+"box": [
+0,
+0,
+256,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 101,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“Prepare yourself!!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 102,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“Fight!!!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 103,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“Let's go, friend!!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 104,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"clear": true
+},
+{
+"text": "“Battle stations!!!”",
+"box": [
+0,
+0,
+256,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 105,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“Almost there...”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 106,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"clear": true
+},
+{
+"text": "“Come and get me!!”",
+"box": [
+0,
+0,
+256,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 107,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“Too easy!!!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 108,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“It's a reach!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 109,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“Here it comes!!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 110,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“I'm on a roll!!!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 111,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"clear": true
+},
+{
+"text": "“What's the matter...”",
+"box": [
+0,
+0,
+256,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 112,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“About time?!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 113,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"clear": true
+},
+{
+"text": "“I'm counting on you!!!”",
+"box": [
+0,
+0,
+256,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 114,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“Harlock!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 115,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“Meow!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 116,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“Mrrrow!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 117,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"clear": true
+},
+{
+"text": "“Mew~ mew~!!!”",
+"box": [
+0,
+0,
+256,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 118,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“I'll be waiting!!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 119,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“Goram!!!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 120,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“It's a chance!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 121,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"clear": true
+},
+{
+"text": "“We are the Mazone!”",
+"box": [
+0,
+0,
+256,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 122,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"clear": true
+},
+{
+"text": "“And who are you?!”",
+"box": [
+0,
+0,
+256,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 123,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“I'll do it!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 124,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“Don't mock me!!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 125,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"clear": true
+},
+{
+"text": "“Ha ha ha~!!!”",
+"box": [
+0,
+0,
+256,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 126,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+64,
+32
+],
+"clear": true
+},
+{
+"text": "“Kwee~”",
+"box": [
+0,
+0,
+64,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 127,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“Kweee~!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 128,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"clear": true
+},
+{
+"text": "“Get 'em~!!!”",
+"box": [
+0,
+0,
+256,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 129,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“Right, let's go!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 130,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“Perfect!!!”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 131,
+"note": "speech caption",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "“What?”",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 20,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 132,
+"note": "name plate",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "Daiba",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 22,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 133,
+"note": "name plate",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "Doctor Zero",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 22,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 134,
+"note": "name plate",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "Emeraldas",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 22,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 135,
+"note": "name plate",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "Harlock",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 22,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 136,
+"note": "name plate",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "Yuki",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 22,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 137,
+"note": "name plate",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "Chief Maji",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 22,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 138,
+"note": "name plate",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "Masu-san",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 22,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 139,
+"note": "name plate",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "Mayu",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 22,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 140,
+"note": "name plate",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "Mii-kun",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 22,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 141,
+"note": "name plate",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "Mime",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 22,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 142,
+"note": "name plate",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "Rafflesia",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 22,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 143,
+"note": "name plate",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "Prime Minister",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 22,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 144,
+"note": "name plate",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "Tochiro",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 22,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 145,
+"note": "name plate",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "Tori-san",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 22,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 146,
+"note": "name plate",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "Yattaran",
+"box": [
+0,
+0,
+128,
+32
+],
+"size": 22,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+0,
+0,
+0
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 0,
+"note": "mode label",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "Arcadia Mode",
+"box": [
+0,
+1,
+128,
+31
+],
+"size": 21,
+"color": [
+243,
+1,
+1
+],
+"outline": [
+252,
+252,
+251
+],
+"ow": 2,
+"glow": [
+31,
+12,
+11,
+230
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 39,
+"note": "mode label",
+"ops": [
+{
+"fill": [
+0,
+0,
+128,
+32
+],
+"clear": true
+},
+{
+"text": "Chance Time",
+"box": [
+0,
+1,
+128,
+31
+],
+"size": 21,
+"color": [
+246,
+2,
+1
+],
+"outline": [
+252,
+252,
+251
+],
+"ow": 2,
+"glow": [
+31,
+12,
+11,
+230
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 72,
+"note": "mode label",
+"ops": [
+{
+"fill": [
+0,
+0,
+64,
+32
+],
+"clear": true
+},
+{
+"text": "Kakuhen",
+"box": [
+0,
+1,
+64,
+31
+],
+"size": 21,
+"color": [
+217,
+27,
+1
+],
+"outline": [
+252,
+252,
+251
+],
+"ow": 2,
+"glow": [
+31,
+12,
+11,
+230
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00000.DAT",
+"tex": 84,
+"note": "チャンス!? sign",
+"ops": [
+{
+"erase": [
+12,
+9,
+117,
+27
+],
+"match": [
+[
+239,
+231,
+0
+],
+[
+214,
+206,
+0
+],
+[
+181,
+181,
+0
+],
+[
+120,
+110,
+0
+],
+[
+90,
+90,
+0
+]
+],
+"tol": 70,
+"grow": 1
+},
+{
+"text": "CHANCE!?",
+"box": [
+12,
+8,
+117,
+27
+],
+"size": 17,
+"color": [
+239,
+231,
+0
+],
+"outline": [
+0,
+20,
+25
+],
+"ow": 1,
+"align": "center",
+"font": "bold"
+}
+]
+}
+]

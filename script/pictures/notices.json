@@ -1,0 +1,223 @@
+[
+{
+"txd": "TXD00010.DAT",
+"tex": 1,
+"note": "health warning",
+"ops": [
+{
+"fill": [
+0,
+0,
+512,
+256
+],
+"clear": true
+},
+{
+"text": "This game uses effects such as flashing",
+"box": [
+6,
+4,
+506,
+38
+],
+"size": 20,
+"color": [
+253,
+253,
+253
+],
+"outline": [
+5,
+5,
+5
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+},
+{
+"text": "lamps and bright flashes. Some people who",
+"box": [
+6,
+39,
+506,
+73
+],
+"size": 20,
+"color": [
+253,
+253,
+253
+],
+"outline": [
+5,
+5,
+5
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+},
+{
+"text": "are sensitive to strong or flashing light may",
+"box": [
+6,
+74,
+506,
+108
+],
+"size": 20,
+"color": [
+253,
+253,
+253
+],
+"outline": [
+5,
+5,
+5
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+},
+{
+"text": "suffer temporary muscle spasms or loss of",
+"box": [
+6,
+109,
+506,
+143
+],
+"size": 20,
+"color": [
+253,
+253,
+253
+],
+"outline": [
+5,
+5,
+5
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+},
+{
+"text": "consciousness. Before playing, please read the",
+"box": [
+6,
+144,
+506,
+178
+],
+"size": 20,
+"color": [
+253,
+253,
+253
+],
+"outline": [
+5,
+5,
+5
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+},
+{
+"text": "“Health Precautions” in the instruction manual.",
+"box": [
+6,
+179,
+506,
+213
+],
+"size": 20,
+"color": [
+253,
+253,
+253
+],
+"outline": [
+5,
+5,
+5
+],
+"ow": 2,
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00010.DAT",
+"tex": 0,
+"note": "RenderWare notice",
+"ops": [
+{
+"fill": [
+0,
+0,
+512,
+64
+],
+"clear": true
+},
+{
+"text": "RenderWare is a trademark or registered trademark of Criterion",
+"box": [
+2,
+4,
+510,
+22
+],
+"size": 13,
+"color": [
+255,
+255,
+255
+],
+"align": "center",
+"font": "bold"
+},
+{
+"text": "Software Ltd or its affiliates. Portions of this software are",
+"box": [
+2,
+22,
+510,
+40
+],
+"size": 13,
+"color": [
+255,
+255,
+255
+],
+"align": "center",
+"font": "bold"
+},
+{
+"text": "© 1998-2007 Criterion Software Ltd and its licensors.",
+"box": [
+2,
+40,
+510,
+58
+],
+"size": 13,
+"color": [
+255,
+255,
+255
+],
+"align": "center",
+"font": "bold"
+}
+]
+}
+]

@@ -1,0 +1,513 @@
+{
+"_about": "Profile cards in the jackpot-round movies (tools/cardfix.py). Each card plays in two clips (same English).",
+"MVCH1500": {
+"kind": "char",
+"name": "Tadashi Daiba",
+"text": "Son of the scientist Tsuyoshi Daiba. After meeting Harlock, he resolved to sail on the Arcadia.",
+"_ja": "台羽 正 / 科学者、台羽強の息子。ハーロックと出会い、アルカディア号に乗ることを決意。"
+},
+"MVCH1501": {
+"kind": "char",
+"name": "Tadashi Daiba",
+"text": "Son of the scientist Tsuyoshi Daiba. After meeting Harlock, he resolved to sail on the Arcadia."
+},
+"MVCH1504": {
+"kind": "char",
+"name": "Kei Yuki",
+"text": "A member of the Arcadia's crew. Orphaned and jailed after an assault case, she was rescued by Harlock.",
+"_ja": "有紀 螢 / アルカディア号の乗組員。両親を失い、傷害事件で投獄されていたところをハーロックに助けられた。"
+},
+"MVCH1505": {
+"kind": "char",
+"name": "Kei Yuki",
+"text": "A member of the Arcadia's crew. Orphaned and jailed after an assault case, she was rescued by Harlock."
+},
+"MVCH1508": {
+"kind": "char",
+"name": "Masu Amishima",
+"text": "The Arcadia's head cook. An exceedingly bold and formidable lady.",
+"_ja": "網島 ます / アルカディア号の料理長。きわめて豪胆かつ迫力的なおばさんである。"
+},
+"MVCH1509": {
+"kind": "char",
+"name": "Masu Amishima",
+"text": "The Arcadia's head cook. An exceedingly bold and formidable lady."
+},
+"MVCH1512": {
+"kind": "char",
+"name": "Doctor Zero",
+"text": "The Arcadia's ship's doctor, who loves sake and cats above all. Before boarding, he ran a clinic for the poor in the city's lower levels.",
+"_ja": "ドクターゼロ / 酒と猫をこよなく愛する、アルカディア号の船医。乗艦前は、都市下層部で貧しい人々を相手に開業していた。"
+},
+"MVCH1513": {
+"kind": "char",
+"name": "Doctor Zero",
+"text": "The Arcadia's ship's doctor, who loves sake and cats above all. Before boarding, he ran a clinic for the poor in the city's lower levels."
+},
+"MVCH1516": {
+"kind": "char",
+"name": "Mime",
+"text": "A woman who has given her life to Harlock and the Arcadia. A being from a planet where alcohol is the staple food.",
+"_ja": "ミーメ / ハーロックとアルカディア号に命をささげた女。アルコールを主食とする星の生物。"
+},
+"MVCH1517": {
+"kind": "char",
+"name": "Mime",
+"text": "A woman who has given her life to Harlock and the Arcadia. A being from a planet where alcohol is the staple food."
+},
+"MVCH1520": {
+"kind": "char",
+"name": "Chief Engineer Maji",
+"text": "Formerly a crewman of the Earth Federation patrol ship Braves. He joined the Arcadia to win back his beloved daughter.",
+"_ja": "魔地機関長 / もと地球連邦警備隊ブレーブス号の乗組員。愛娘を取り戻すべく、アルカディア号に乗り込んだ。"
+},
+"MVCH1521": {
+"kind": "char",
+"name": "Chief Engineer Maji",
+"text": "Formerly a crewman of the Earth Federation patrol ship Braves. He joined the Arcadia to win back his beloved daughter."
+},
+"MVCH1524": {
+"kind": "char",
+"name": "First Mate Yattaran",
+"text": "The Arcadia's number two after Harlock, but always absorbed in his model kits, he rarely does any work.",
+"_ja": "ヤッタラン副長 / ハーロックに次ぐアルカディア号のナンバー2だが、常にプラモデルに熱中しており、めったに仕事をしない。"
+},
+"MVCH1525": {
+"kind": "char",
+"name": "First Mate Yattaran",
+"text": "The Arcadia's number two after Harlock, but always absorbed in his model kits, he rarely does any work."
+},
+"MVCH1528": {
+"kind": "char",
+"name": "Tochiro Oyama",
+"text": "Harlock's best friend and a genius scientist. He designed and built the Arcadia.",
+"_ja": "大山トチロー / ハーロックの親友であり、天才科学者。アルカディア号を設計建造した。"
+},
+"MVCH1529": {
+"kind": "char",
+"name": "Tochiro Oyama",
+"text": "Harlock's best friend and a genius scientist. He designed and built the Arcadia."
+},
+"MVCH1532": {
+"kind": "char",
+"name": "Mayu Oyama",
+"text": "Tochiro's daughter. At Tochiro's wish, she is being raised on Earth.",
+"_ja": "大山 まゆ / トチローの娘。トチローの願いにより、地球で育てられている。"
+},
+"MVCH1533": {
+"kind": "char",
+"name": "Mayu Oyama",
+"text": "Tochiro's daughter. At Tochiro's wish, she is being raised on Earth."
+},
+"MVCH1544": {
+"kind": "char",
+"name": "Captain Harlock",
+"text": "A great pirate who roams the sea of space. His birth and past are wrapped in mystery.",
+"_ja": "キャプテン・ハーロック / 宇宙を股にかける大海賊。出生も経歴も一切が謎につつまれた人物。"
+},
+"MVCH1545": {
+"kind": "char",
+"name": "Captain Harlock",
+"text": "A great pirate who roams the sea of space. His birth and past are wrapped in mystery."
+},
+"MVCH1552": {
+"kind": "char",
+"name": "Queen Emeraldas",
+"text": "Captain of the Queen Emeraldas. A wanderer drifting endlessly through space.",
+"_ja": "クイーン・エメラルダス / クイーン・エメラルダス号の艦長。宇宙をさまよい続けるさすらいの女。"
+},
+"MVCH1553": {
+"kind": "char",
+"name": "Queen Emeraldas",
+"text": "Captain of the Queen Emeraldas. A wanderer drifting endlessly through space."
+},
+"MVCH1536": {
+"kind": "ship",
+"name": "Arcadia (TV)",
+"text": [
+"^Arcadia (TV series)",
+"Length    400 m",
+"Width     290 m",
+"Height    160 m",
+"A heavily armored spaceship",
+"built on planet Heavy Melder.",
+"A dimensional fluid engine,",
+"driven by the energy ore",
+"Gravium, powers it."
+],
+"_ja": "アルカディア号(TV版) / 全長 400m 全幅 290m 全高 160m / 惑星ヘビーメルダーで建造された重装甲の宇宙船 エネルギー鉱石グラビュームによって作動する次元流体動力エンジンを搭載",
+"rows": [
+28,
+191
+],
+"span": [
+39,
+181
+]
+},
+"MVCH1537": {
+"kind": "ship",
+"name": "Arcadia (TV)",
+"text": [
+"^Arcadia (TV series)",
+"Length    400 m",
+"Width     290 m",
+"Height    160 m",
+"A heavily armored spaceship",
+"built on planet Heavy Melder.",
+"A dimensional fluid engine,",
+"driven by the energy ore",
+"Gravium, powers it."
+],
+"rows": [
+28,
+191
+],
+"span": [
+39,
+181
+]
+},
+"MVCH1540": {
+"kind": "ship",
+"name": "Arcadia (Movie)",
+"text": [
+"^Arcadia (movie)",
+"Length    400 m",
+"Width     260 m",
+"Height    158 m",
+"Built in secret by Tochiro",
+"in a spaceport dock beneath",
+"Illumidas-occupied Earth.",
+"Its sperm-whale bow and",
+"sailing-ship stern give it",
+"a shape all its own."
+],
+"_ja": "アルカディア号(劇場版) / 全長 400m 全幅 260m 全高 158m / イルミダス占領下における地球の大空港地下ドックでトチローにより密かに建造された マッコウクジラを思わせる艦首と帆船をモチーフとした艦尾は独特のフォルムを持つ",
+"rows": [
+28,
+206
+],
+"span": [
+39,
+197
+]
+},
+"MVCH1541": {
+"kind": "ship",
+"name": "Arcadia (Movie)",
+"text": [
+"^Arcadia (movie)",
+"Length    400 m",
+"Width     260 m",
+"Height    158 m",
+"Built in secret by Tochiro",
+"in a spaceport dock beneath",
+"Illumidas-occupied Earth.",
+"Its sperm-whale bow and",
+"sailing-ship stern give it",
+"a shape all its own."
+],
+"rows": [
+28,
+206
+],
+"span": [
+39,
+197
+]
+},
+"MVCH1548": {
+"kind": "ship",
+"name": "Queen Emeraldas",
+"text": [
+"^Queen Emeraldas",
+"Length    338 m",
+"Weight    unknown",
+"Power     unknown",
+"An airship-style spaceship",
+"armed with 16 particle beam",
+"cannons and more. Its only",
+"crew is Emeraldas."
+],
+"_ja": "クイーン・エメラルダス号 / 全長 338m 重量 不明 動力 不明 / 粒子ビーム16門ほかで武装した飛行船型の宇宙船 乗員はエメラルダスのみ",
+"rows": [
+28,
+158
+],
+"span": [
+39,
+149
+]
+},
+"MVCH1549": {
+"kind": "ship",
+"name": "Queen Emeraldas",
+"text": [
+"^Queen Emeraldas",
+"Length    338 m",
+"Weight    unknown",
+"Power     unknown",
+"An airship-style spaceship",
+"armed with 16 particle beam",
+"cannons and more. Its only",
+"crew is Emeraldas."
+],
+"rows": [
+28,
+158
+],
+"span": [
+39,
+149
+]
+},
+"GALLERY0008": {
+"kind": "gchar",
+"name": "Tadashi Daiba",
+"text": "Son of the scientist Tsuyoshi Daiba. After meeting Harlock, he resolved to sail on the Arcadia."
+},
+"GALLERY0009": {
+"kind": "gchar",
+"name": "Tadashi Daiba",
+"text": "Son of the scientist Tsuyoshi Daiba. After meeting Harlock, he resolved to sail on the Arcadia."
+},
+"GALLERY0010": {
+"kind": "gchar",
+"name": "Kei Yuki",
+"text": "A member of the Arcadia's crew. Orphaned and jailed after an assault case, she was rescued by Harlock."
+},
+"GALLERY0011": {
+"kind": "gchar",
+"name": "Kei Yuki",
+"text": "A member of the Arcadia's crew. Orphaned and jailed after an assault case, she was rescued by Harlock."
+},
+"GALLERY0012": {
+"kind": "gchar",
+"name": "Masu Amishima",
+"text": "The Arcadia's head cook. An exceedingly bold and formidable lady."
+},
+"GALLERY0013": {
+"kind": "gchar",
+"name": "Masu Amishima",
+"text": "The Arcadia's head cook. An exceedingly bold and formidable lady."
+},
+"GALLERY0014": {
+"kind": "gchar",
+"name": "Doctor Zero",
+"text": "The Arcadia's ship's doctor, who loves sake and cats above all. Before boarding, he ran a clinic for the poor in the city's lower levels."
+},
+"GALLERY0015": {
+"kind": "gchar",
+"name": "Doctor Zero",
+"text": "The Arcadia's ship's doctor, who loves sake and cats above all. Before boarding, he ran a clinic for the poor in the city's lower levels."
+},
+"GALLERY0016": {
+"kind": "gchar",
+"name": "Mime",
+"text": "A woman who has given her life to Harlock and the Arcadia. A being from a planet where alcohol is the staple food."
+},
+"GALLERY0017": {
+"kind": "gchar",
+"name": "Mime",
+"text": "A woman who has given her life to Harlock and the Arcadia. A being from a planet where alcohol is the staple food."
+},
+"GALLERY0018": {
+"kind": "gchar",
+"name": "Chief Engineer Maji",
+"text": "Formerly a crewman of the Earth Federation patrol ship Braves. He joined the Arcadia to win back his beloved daughter."
+},
+"GALLERY0019": {
+"kind": "gchar",
+"name": "Chief Engineer Maji",
+"text": "Formerly a crewman of the Earth Federation patrol ship Braves. He joined the Arcadia to win back his beloved daughter."
+},
+"GALLERY0020": {
+"kind": "gchar",
+"name": "First Mate Yattaran",
+"text": "The Arcadia's number two after Harlock, but always absorbed in his model kits, he rarely does any work."
+},
+"GALLERY0021": {
+"kind": "gchar",
+"name": "First Mate Yattaran",
+"text": "The Arcadia's number two after Harlock, but always absorbed in his model kits, he rarely does any work."
+},
+"GALLERY0022": {
+"kind": "gchar",
+"name": "Tochiro Oyama",
+"text": "Harlock's best friend and a genius scientist. He designed and built the Arcadia."
+},
+"GALLERY0023": {
+"kind": "gchar",
+"name": "Tochiro Oyama",
+"text": "Harlock's best friend and a genius scientist. He designed and built the Arcadia."
+},
+"GALLERY0024": {
+"kind": "gchar",
+"name": "Mayu Oyama",
+"text": "Tochiro's daughter. At Tochiro's wish, she is being raised on Earth."
+},
+"GALLERY0025": {
+"kind": "gchar",
+"name": "Mayu Oyama",
+"text": "Tochiro's daughter. At Tochiro's wish, she is being raised on Earth."
+},
+"GALLERY0026": {
+"kind": "gship",
+"name": "Arcadia (TV)",
+"text": [
+"^Arcadia (TV series)",
+"Length    400 m",
+"Width     290 m",
+"Height    160 m",
+"A heavily armored spaceship",
+"built on planet Heavy Melder.",
+"A dimensional fluid engine,",
+"driven by the energy ore",
+"Gravium, powers it."
+],
+"rows": [
+45,
+264
+],
+"span": [
+60,
+251
+]
+},
+"GALLERY0027": {
+"kind": "gship",
+"name": "Arcadia (TV)",
+"text": [
+"^Arcadia (TV series)",
+"Length    400 m",
+"Width     290 m",
+"Height    160 m",
+"A heavily armored spaceship",
+"built on planet Heavy Melder.",
+"A dimensional fluid engine,",
+"driven by the energy ore",
+"Gravium, powers it."
+],
+"rows": [
+45,
+264
+],
+"span": [
+60,
+251
+]
+},
+"GALLERY0028": {
+"kind": "gship",
+"name": "Arcadia (Movie)",
+"text": [
+"^Arcadia (movie)",
+"Length    400 m",
+"Width     260 m",
+"Height    158 m",
+"Built in secret by Tochiro",
+"in a spaceport dock beneath",
+"Illumidas-occupied Earth.",
+"Its sperm-whale bow and",
+"sailing-ship stern give it",
+"a shape all its own."
+],
+"rows": [
+45,
+285
+],
+"span": [
+60,
+273
+]
+},
+"GALLERY0029": {
+"kind": "gship",
+"name": "Arcadia (Movie)",
+"text": [
+"^Arcadia (movie)",
+"Length    400 m",
+"Width     260 m",
+"Height    158 m",
+"Built in secret by Tochiro",
+"in a spaceport dock beneath",
+"Illumidas-occupied Earth.",
+"Its sperm-whale bow and",
+"sailing-ship stern give it",
+"a shape all its own."
+],
+"rows": [
+45,
+285
+],
+"span": [
+60,
+273
+]
+},
+"GALLERY0030": {
+"kind": "gchar",
+"name": "Captain Harlock",
+"text": "A great pirate who roams the sea of space. His birth and past are wrapped in mystery."
+},
+"GALLERY0031": {
+"kind": "gchar",
+"name": "Captain Harlock",
+"text": "A great pirate who roams the sea of space. His birth and past are wrapped in mystery."
+},
+"GALLERY0032": {
+"kind": "gship",
+"name": "Queen Emeraldas",
+"text": [
+"^Queen Emeraldas",
+"Length    338 m",
+"Weight    unknown",
+"Power     unknown",
+"An airship-style spaceship",
+"armed with 16 particle beam",
+"cannons and more. Its only",
+"crew is Emeraldas."
+],
+"rows": [
+45,
+220
+],
+"span": [
+60,
+208
+]
+},
+"GALLERY0033": {
+"kind": "gship",
+"name": "Queen Emeraldas",
+"text": [
+"^Queen Emeraldas",
+"Length    338 m",
+"Weight    unknown",
+"Power     unknown",
+"An airship-style spaceship",
+"armed with 16 particle beam",
+"cannons and more. Its only",
+"crew is Emeraldas."
+],
+"rows": [
+45,
+220
+],
+"span": [
+60,
+208
+]
+},
+"GALLERY0034": {
+"kind": "gchar",
+"name": "Queen Emeraldas",
+"text": "Captain of the Queen Emeraldas. A wanderer drifting endlessly through space."
+},
+"GALLERY0035": {
+"kind": "gchar",
+"name": "Queen Emeraldas",
+"text": "Captain of the Queen Emeraldas. A wanderer drifting endlessly through space."
+}
+}

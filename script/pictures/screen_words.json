@@ -1,0 +1,444 @@
+[
+{
+"txd": "TXD00007.DAT",
+"tex": 5,
+"note": "あと N 回 = Only N more",
+"ops": [
+{
+"fill": [
+0,
+0,
+32,
+32
+],
+"clear": true
+},
+{
+"text": "Only",
+"box": [
+0,
+2,
+32,
+30
+],
+"size": 13,
+"color": [
+247,
+0,
+1
+],
+"outline": [
+251,
+251,
+251
+],
+"ow": 1,
+"glow": [
+2,
+2,
+1,
+230
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00007.DAT",
+"tex": 6,
+"note": "あと N 回 = Only N more",
+"ops": [
+{
+"fill": [
+0,
+0,
+32,
+32
+],
+"clear": true
+},
+{
+"text": "more",
+"box": [
+0,
+2,
+32,
+30
+],
+"size": 13,
+"color": [
+247,
+0,
+1
+],
+"outline": [
+251,
+251,
+251
+],
+"ow": 1,
+"glow": [
+2,
+2,
+1,
+230
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00009.DAT",
+"tex": 2,
+"note": "アルカディア/継続/モード/突入 (white)",
+"ops": [
+{
+"fill": [
+0,
+0,
+512,
+128
+],
+"clear": true
+},
+{
+"text": "ARCADIA",
+"box": [
+8,
+10,
+504,
+118
+],
+"size": 84,
+"color": [
+255,
+253,
+250
+],
+"outline": [
+202,
+202,
+202
+],
+"ow": 1,
+"align": "center",
+"font": "oblique"
+}
+]
+},
+{
+"txd": "TXD00009.DAT",
+"tex": 6,
+"note": "same, red glow version",
+"ops": [
+{
+"fill": [
+0,
+0,
+512,
+128
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "ARCADIA",
+"box": [
+4,
+4,
+508,
+124
+],
+"size": 84,
+"color": [
+255,
+0,
+0
+],
+"outline": [
+255,
+0,
+0
+],
+"ow": 3,
+"halo": [
+200,
+0,
+0,
+6
+],
+"align": "center",
+"font": "oblique"
+}
+]
+},
+{
+"txd": "TXD00009.DAT",
+"tex": 3,
+"note": "アルカディア/継続/モード/突入 (white)",
+"ops": [
+{
+"fill": [
+0,
+0,
+512,
+128
+],
+"clear": true
+},
+{
+"text": "CONTINUES",
+"box": [
+8,
+10,
+504,
+118
+],
+"size": 84,
+"color": [
+255,
+253,
+250
+],
+"outline": [
+202,
+202,
+202
+],
+"ow": 1,
+"align": "center",
+"font": "oblique"
+}
+]
+},
+{
+"txd": "TXD00009.DAT",
+"tex": 7,
+"note": "same, red glow version",
+"ops": [
+{
+"fill": [
+0,
+0,
+512,
+128
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "CONTINUES",
+"box": [
+4,
+4,
+508,
+124
+],
+"size": 84,
+"color": [
+255,
+0,
+0
+],
+"outline": [
+255,
+0,
+0
+],
+"ow": 3,
+"halo": [
+200,
+0,
+0,
+6
+],
+"align": "center",
+"font": "oblique"
+}
+]
+},
+{
+"txd": "TXD00009.DAT",
+"tex": 4,
+"note": "アルカディア/継続/モード/突入 (white)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+128
+],
+"clear": true
+},
+{
+"text": "MODE",
+"box": [
+8,
+10,
+248,
+118
+],
+"size": 84,
+"color": [
+255,
+253,
+250
+],
+"outline": [
+202,
+202,
+202
+],
+"ow": 1,
+"align": "center",
+"font": "oblique"
+}
+]
+},
+{
+"txd": "TXD00009.DAT",
+"tex": 8,
+"note": "same, red glow version",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+128
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "MODE",
+"box": [
+4,
+4,
+252,
+124
+],
+"size": 84,
+"color": [
+255,
+0,
+0
+],
+"outline": [
+255,
+0,
+0
+],
+"ow": 3,
+"halo": [
+200,
+0,
+0,
+6
+],
+"align": "center",
+"font": "oblique"
+}
+]
+},
+{
+"txd": "TXD00009.DAT",
+"tex": 5,
+"note": "アルカディア/継続/モード/突入 (white)",
+"ops": [
+{
+"fill": [
+0,
+0,
+512,
+128
+],
+"clear": true
+},
+{
+"text": "START!",
+"box": [
+8,
+10,
+504,
+118
+],
+"size": 84,
+"color": [
+255,
+253,
+250
+],
+"outline": [
+202,
+202,
+202
+],
+"ow": 1,
+"align": "center",
+"font": "oblique"
+}
+]
+},
+{
+"txd": "TXD00009.DAT",
+"tex": 9,
+"note": "same, red glow version",
+"ops": [
+{
+"fill": [
+0,
+0,
+512,
+128
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "START!",
+"box": [
+4,
+4,
+508,
+124
+],
+"size": 84,
+"color": [
+255,
+0,
+0
+],
+"outline": [
+255,
+0,
+0
+],
+"ow": 3,
+"halo": [
+200,
+0,
+0,
+6
+],
+"align": "center",
+"font": "oblique"
+}
+]
+}
+]

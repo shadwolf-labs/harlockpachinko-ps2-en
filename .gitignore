@@ -1,0 +1,29 @@
+# Game data and anything extracted from it: never in git
+*.iso
+*.bin
+*.ISO
+*.BIN
+*.cue
+*.xdelta
+work/
+extracted/
+captures/
+test_*/
+release/
+script/*.xlsx
+# Tools copied from elsewhere (large, not ours)
+devtools/
+# Python / misc
+__pycache__/
+*.pyc
+out/
+*_files/
+*.DAT
+*.PGP
+*.SFD
+*.ADX
+*.ACX
+*.IMG
+*.ICO
+*.ee
+*.p2s

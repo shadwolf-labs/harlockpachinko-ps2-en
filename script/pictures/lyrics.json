@@ -1,0 +1,1766 @@
+[
+{
+"txd": "TXD00005.DAT",
+"tex": 20,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "I set out with my eyes fixed ahead",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 21,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "for I have no regrets for yesterday",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 22,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "I need no comfort; I want solitude",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 23,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "only alone can I chase my dream",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 24,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "O space, O sea of frozen stars",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 25,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "my soul will keep on challenging you",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 26,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "The colder and harsher you are,",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 27,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "the hotter my blood will keep burning",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 28,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "Scars that grow in exchange for freedom,",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 29,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "even searing pain shows I'm alive",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 30,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "Some days love made me stop my steps,",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 31,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "but that too is part of the distant past",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 32,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "O space, O wasteland of parched stars",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 33,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "I will stake all of this life of mine",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 34,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "The one and only thing I aim for",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 35,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "is a life where I can die with a smile",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 36,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "Though night goes on, the sun won't die",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 37,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "it burns on at the far end of the dark",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 38,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "Lift up your face, my friend",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 39,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "let's look up at the dawn",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 40,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "Friend yet unmet, tomorrow will come",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 41,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "Deep in the frozen earth, in secret,",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 42,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "the life of the flowers lives on",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 43,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "Don't you lose it, my friend,",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 44,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "that seed of hope",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 45,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "Unknown friend, tomorrow will come",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 46,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "Alone, each of us is a tiny raindrop",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 47,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "but together we can become an ocean",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 48,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "Let's join them, my friend,",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 49,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "the palms of our hearts",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 50,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "My friend, tomorrow will surely come",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 51,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "Don't let your tears go to waste",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 52,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "turn them to strength for days ahead",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 53,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "I want you to live, my friend,",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 54,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "for the sake of the ones you love",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+},
+{
+"txd": "TXD00005.DAT",
+"tex": 55,
+"note": "lyric line (user decision 4)",
+"ops": [
+{
+"fill": [
+0,
+0,
+256,
+32
+],
+"color": [
+0,
+0,
+0
+]
+},
+{
+"text": "All my friends, tomorrow will come",
+"box": [
+1,
+0,
+255,
+32
+],
+"size": 15,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+120,
+230,
+120
+],
+"ow": 1,
+"halo": [
+20,
+170,
+20,
+3
+],
+"align": "center",
+"font": "bold"
+}
+]
+}
+]

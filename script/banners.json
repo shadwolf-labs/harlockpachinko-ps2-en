@@ -1,0 +1,256 @@
+{
+"_about": "Big banners burned into the movies (tools/bannerfix.py). Terms from docs/GLOSSARY.md.",
+"MVCH1003": {
+"type": "plate",
+"box": [
+14,
+74,
+418,
+292
+],
+"lines": [
+[
+"KAKUHEN",
+"fire"
+],
+[
+"START!",
+"fire"
+]
+],
+"from": 0,
+"fade": 1,
+"_ja": "確率変動 突入"
+},
+"MVCH2100": {
+"type": "band",
+"box": [
+70,
+114,
+366,
+172
+],
+"text": "PRESS TO FIRE!",
+"size": 30,
+"from": 140,
+"_ja": "ボタンで撃て"
+},
+"MVCH1004": {
+"type": "plate",
+"box": [
+10,
+84,
+422,
+312
+],
+"lines": [
+[
+"CHANCE TIME",
+"silver"
+],
+[
+"100 SPINS",
+"silver"
+]
+],
+"_ja": "チャンスタイム 100回",
+"from": 96,
+"fade": 16
+},
+"MVCH1005": {
+"type": "plate",
+"box": [
+4,
+52,
+428,
+280
+],
+"lines": [
+[
+"ARCADIA",
+"fire"
+],
+[
+"MODE START!",
+"silver"
+]
+],
+"_ja": "アルカディア モード突入",
+"from": 104,
+"fade": 3
+},
+"MVCH1006": {
+"type": "plate",
+"box": [
+4,
+52,
+428,
+280
+],
+"lines": [
+[
+"ARCADIA",
+"fire"
+],
+[
+"MODE CONTINUES",
+"silver"
+]
+],
+"_ja": "アルカディア モード継続",
+"from": 102,
+"fade": 3
+},
+"MVCH1000": {
+"type": "plate",
+"box": [
+4,
+52,
+428,
+280
+],
+"lines": [
+[
+"ARCADIA",
+"fire"
+],
+[
+"MODE START!",
+"silver"
+]
+],
+"from": 650,
+"fade": 60,
+"_ja": "アルカディア モード突入 (end of the clip)"
+},
+"MVCH2101": {
+"type": "band",
+"box": [
+70,
+114,
+366,
+172
+],
+"text": "PRESS TO FIRE!",
+"size": 30,
+"from": 140
+},
+"MVCH2102": {
+"type": "band",
+"box": [
+70,
+114,
+366,
+172
+],
+"text": "PRESS TO FIRE!",
+"size": 30,
+"from": 140
+},
+"MVCH4429": {
+"type": "band",
+"box": [
+60,
+3,
+372,
+53
+],
+"text": "PRESS TO FIRE!",
+"size": 32,
+"from": 490,
+"to": 596,
+"ref": 560,
+"color": [
+255,
+235,
+228
+],
+"_ja": "ボタンで撃て (top band)",
+"bright": 42,
+"delta": 12
+},
+"GALLERY0003": {
+"type": "plate",
+"box": [
+22,
+96,
+618,
+398
+],
+"lines": [
+[
+"KAKUHEN",
+"fire"
+],
+[
+"START!",
+"fire"
+]
+],
+"from": 0,
+"fade": 1
+},
+"GALLERY0005": {
+"type": "plate",
+"box": [
+12,
+124,
+628,
+424
+],
+"lines": [
+[
+"CHANCE TIME",
+"silver"
+],
+[
+"100 SPINS",
+"silver"
+]
+],
+"from": 96,
+"fade": 16
+},
+"GALLERY0006": {
+"type": "plate",
+"box": [
+6,
+66,
+634,
+382
+],
+"lines": [
+[
+"ARCADIA",
+"fire"
+],
+[
+"MODE START!",
+"silver"
+]
+],
+"from": 104,
+"fade": 3
+},
+"GALLERY0007": {
+"type": "plate",
+"box": [
+6,
+66,
+634,
+382
+],
+"lines": [
+[
+"ARCADIA",
+"fire"
+],
+[
+"MODE CONTINUES",
+"silver"
+]
+],
+"from": 102,
+"fade": 3
+}
+}

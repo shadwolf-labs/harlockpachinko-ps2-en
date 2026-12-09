@@ -1,0 +1,91 @@
+{
+"_about": "Cards inside the long gallery jackpot-round movie (tools/longfix.py); each segment uses the card's English from script/cards.json; ref = the picture where the card has settled (found by matching the card's own gallery clip). Boundaries 45 pictures into the next card's stretch: the wipe that takes a card away comes before the next card appears.",
+"GALLERY0002": {
+"segments": [
+{
+"card": "GALLERY0008",
+"from": 0,
+"to": 314,
+"ref": 161
+},
+{
+"card": "GALLERY0010",
+"from": 315,
+"to": 620,
+"ref": 431
+},
+{
+"card": "GALLERY0012",
+"from": 621,
+"to": 998,
+"ref": 737
+},
+{
+"card": "GALLERY0014",
+"from": 999,
+"to": 1304,
+"ref": 1115
+},
+{
+"card": "GALLERY0016",
+"from": 1305,
+"to": 1574,
+"ref": 1421
+},
+{
+"card": "GALLERY0018",
+"from": 1575,
+"to": 1916,
+"ref": 1691
+},
+{
+"card": "GALLERY0020",
+"from": 1917,
+"to": 2186,
+"ref": 2033
+},
+{
+"card": "GALLERY0022",
+"from": 2187,
+"to": 2492,
+"ref": 2303
+},
+{
+"card": "GALLERY0024",
+"from": 2493,
+"to": 2762,
+"ref": 2609
+},
+{
+"card": "GALLERY0026",
+"from": 2763,
+"to": 3120,
+"ref": 2859
+},
+{
+"card": "GALLERY0028",
+"from": 3121,
+"to": 3406,
+"ref": 3217
+},
+{
+"card": "GALLERY0030",
+"from": 3407,
+"to": 3640,
+"ref": 3523
+},
+{
+"card": "GALLERY0032",
+"from": 3641,
+"to": 3926,
+"ref": 3737
+},
+{
+"card": "GALLERY0034",
+"from": 3927,
+"to": 4739,
+"ref": 4043
+}
+]
+}
+}

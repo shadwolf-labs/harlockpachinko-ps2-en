@@ -1,0 +1,1575 @@
+[
+{
+"txd": "TXD00001.DAT",
+"tex": 3,
+"note": "messages (tools/msgfix.py)",
+"ops": [
+{
+"fill": [
+0,
+0,
+512,
+18
+],
+"clear": true
+},
+{
+"fill": [
+0,
+18,
+464,
+35
+],
+"clear": true
+},
+{
+"fill": [
+486,
+18,
+512,
+35
+],
+"clear": true
+},
+{
+"fill": [
+0,
+35,
+512,
+256
+],
+"clear": true
+},
+{
+"text": "Select a",
+"box": [
+0,
+233,
+59,
+250
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "MEMORY CARD slot",
+"box": [
+144,
+161,
+279,
+178
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": ".",
+"box": [
+495,
+233,
+505,
+250
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "1",
+"box": [
+454,
+233,
+467,
+250
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "2",
+"box": [
+468,
+233,
+481,
+250
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "Checking",
+"box": [
+0,
+215,
+68,
+232
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "...",
+"box": [
+433,
+233,
+453,
+250
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "Do not turn off or reset the PlayStation 2,",
+"box": [
+0,
+0,
+328,
+17
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "center",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "and do not insert or remove the MEMORY CARD",
+"box": [
+0,
+17,
+328,
+34
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "center",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "(8MB) (for PlayStation 2) or the controllers.",
+"box": [
+0,
+34,
+328,
+51
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "center",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "Creating",
+"box": [
+207,
+215,
+271,
+232
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "save data",
+"box": [
+400,
+197,
+471,
+214
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "Erasing",
+"box": [
+60,
+233,
+116,
+250
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "Deleting",
+"box": [
+272,
+215,
+335,
+232
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "Formatting",
+"box": [
+87,
+197,
+169,
+214
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "Loading",
+"box": [
+400,
+215,
+460,
+232
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "No",
+"box": [
+409,
+233,
+432,
+250
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "MEMORY CARD (8MB) (for PlayStation 2)",
+"box": [
+0,
+53,
+277,
+70
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "is inserted in",
+"box": [
+219,
+179,
+313,
+196
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "",
+"box": [
+506,
+233,
+511,
+250
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "Stop saving",
+"box": [
+404,
+179,
+490,
+196
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "?",
+"box": [
+482,
+233,
+494,
+250
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "Create",
+"box": [
+227,
+233,
+277,
+250
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "Save data already exists",
+"box": [
+0,
+143,
+172,
+160
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "Overwrite it",
+"box": [
+0,
+197,
+86,
+214
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "Erase this",
+"box": [
+327,
+197,
+399,
+214
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "Saving",
+"box": [
+174,
+233,
+226,
+250
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "failed.",
+"box": [
+329,
+233,
+377,
+250
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "The",
+"box": [
+378,
+233,
+408,
+250
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "does not have enough free space.",
+"box": [
+0,
+89,
+236,
+106
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "To create save data,",
+"box": [
+0,
+161,
+143,
+178
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "KB or more of free space is needed.",
+"box": [
+253,
+71,
+499,
+88
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "This game's save data",
+"box": [
+173,
+143,
+329,
+160
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "may be damaged.",
+"box": [
+280,
+161,
+408,
+178
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "To create new save data,",
+"box": [
+187,
+125,
+362,
+142
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "the damaged data must be deleted.",
+"box": [
+0,
+71,
+252,
+88
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "Delete it",
+"box": [
+336,
+215,
+399,
+232
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "is not formatted.",
+"box": [
+0,
+179,
+121,
+196
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "Format it",
+"box": [
+69,
+215,
+137,
+232
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "found.",
+"box": [
+278,
+233,
+328,
+250
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "Load this",
+"box": [
+138,
+215,
+206,
+232
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "is damaged.",
+"box": [
+314,
+179,
+403,
+196
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "Start anyway",
+"box": [
+122,
+179,
+218,
+196
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "is inserted.",
+"box": [
+170,
+197,
+252,
+214
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "If you change the settings,",
+"box": [
+201,
+107,
+390,
+124
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "the current data will be lost.",
+"box": [
+0,
+107,
+200,
+124
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "Is that OK",
+"box": [
+253,
+197,
+326,
+214
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "Change the settings",
+"box": [
+330,
+143,
+474,
+160
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "Discard the setting changes?",
+"box": [
+237,
+89,
+441,
+106
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "If you quit without saving,",
+"box": [
+0,
+125,
+186,
+142
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+},
+{
+"text": "Discard",
+"box": [
+117,
+233,
+173,
+250
+],
+"size": 12,
+"color": [
+255,
+255,
+255
+],
+"outline": [
+156,
+33,
+66
+],
+"ow": 1,
+"glow": [
+156,
+33,
+66,
+110
+],
+"align": "left",
+"vref": "Ag()",
+"font": "bold"
+}
+]
+}
+]
