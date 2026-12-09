@@ -12,6 +12,12 @@
   23b0978b3454d2f6dcbf3e61e32c70a7, SHA-1 b15ea785935f6e50b1e581b82493e1e237471192). Disc header, volume
   descriptors and directories unchanged (first 300 sectors identical); same size.
 - README.md and screenshots/ (PCSX2 captures); published as one fresh commit on branch main (DECISIONS 19).
+  github.com/shadwolf-labs/harlockpachinko-ps2-en release v1.0 (patch + README.txt), downloaded back: identical.
+- Cleanup (user asked): movie frame sheets/stacks, banner and card working files, previews, audio WAV/padded
+  copies (transcripts kept), test screenshots, old save states (invalid for the current build), the local patch
+  copy (on GitHub). About 4 GB freed. Kept: the .iso, test_j.iso (= the patched game), work/media, disc, txd,
+  pieces, movcache (re-encoded movies, saves hours on a rebuild), audio transcripts, the PCSX2 copy and its
+  memory cards. Work continues on branch main (local master = full history).
 
 **Next** (after 1.0, only if the user wants a 1.1)
 - The 3D cabinet's plate text (MODELS/MDATA.PGP), movie artwork (DECISIONS 15), in-play voice check
