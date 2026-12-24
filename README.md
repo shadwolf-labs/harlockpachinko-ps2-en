@@ -6,6 +6,8 @@ D3 Publisher 2007, SLPS-25746) for the Sony PlayStation 2, by **shadwolf-labs**.
 Sankyo's *CR Fever Captain Harlock* machine (Leiji Matsumoto's *Space Pirate Captain Harlock*): free play,
 study modes, data screens and a gallery of the machine's movies and voices.
 
+**Also known as:** Space Pirate Captain Harlock pachinko. **Platform:** PlayStation 2 (PS2).
+
 **Current version: 1.1** (24 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
@@ -85,6 +87,6 @@ fan project, not affiliated with the rights holders. Please own the original gam
 ## Version history
 
 - **1.1** (2026-12-24): the movies stay original; their English is now drawn over them by the game instead of being
-  part of re-encoded movies. The patch shrinks from 386 MB to 1.6 MB. Apply it to the original image, not to a
+  part of re-encoded movies. The patch shrinks from 386 MB to 1.1 MB. Apply it to the original image, not to a
   disc patched with 1.0.
 - **1.0** (2026-12-08): first release (patch withdrawn, replaced by 1.1).
