@@ -5,10 +5,12 @@ image to test_j.iso (4 GB), every later build rewrites each managed file there i
 bytes), so an edit taken out is also undone on the disc.
 
 Managed files: the TXD picture packs inside BIN/MEDIA.BIN (edits: script/pictures/*.json via picedit.py) and
-the program SLPS_257.46 (patches: tools/patches.py, when there are any).
+the program SLPS_257.46 (patches: tools/patches.py). The movies stay the original's: the program draws the
+English over them (tools/overlay.py).
 
   python -X utf8 tools/build.py [OUT.iso]          (default test_j.iso in the project folder)
 """
+import json
 import os
 import shutil
 import sys
@@ -25,7 +27,18 @@ from game import BOOT, MEDIA, ORIGINAL, ROOT  # noqa: E402
 SECT = 2048
 
 
-MOVIES = set()        # SFD clips edited by tools/moviefix.py (filled by build())
+MOVIES = set()        # SFD clips with burned-in Japanese (filled by build())
+
+
+def translated_movies():
+    """the clips version 1.0 replaced with re-encoded ones: written back as the original's own bytes, so a disc
+    built by an older version is put right too"""
+    out = set()
+    for name in ("movies.json", "cards.json", "banners.json", "longcards.json"):
+        for clip in json.load(open(os.path.join(ROOT, "script", name), encoding="utf-8")):
+            if not clip.startswith("_"):
+                out.add(clip.upper() + ".SFD")
+    return out
 
 
 def locations():
@@ -49,22 +62,13 @@ def build(out_path, log=print):
     if not os.path.exists(out_path) or os.path.getsize(out_path) != size:
         log("copying the original image to %s (4 GB) ..." % os.path.basename(out_path))
         shutil.copyfile(ORIGINAL, out_path)
-    import bannerfix
-    import cardfix
-    import moviefix
-    movies = moviefix.files(log)
-    movies.update(cardfix.files(log))
-    movies.update(bannerfix.files(log))
-    import longfix
-    movies.update(longfix.files(log))
-    MOVIES.update(k.upper() for k in movies)
+    MOVIES.update(translated_movies())      # kept as they are on the original disc (tools/overlay.py draws over them)
     locs = locations()
     wordgen.generate()                 # script/words -> script/pictures/words_gen.json + widths
     msgfix.generate()                  # script/messages.json -> script/pictures/msg_gen.json + patches
     for w in wordgen.WARN:
         log("tight: " + w)
     new = picedit.apply_all(log)
-    new.update(movies)
     try:
         import patches
         prog = patches.apply(log)

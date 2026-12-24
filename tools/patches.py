@@ -2,6 +2,7 @@
 
 - script/words_widths.json: piece widths in the word-piece tables (from tools/wordgen.py).
 - script/sounddemo.json: subtitles for the Sound Demo voices (tools/sdsubs.py: code + lines + one hook).
+- script/overlay.json + movies/cards/banners.json: English drawn over the movies (tools/overlay.py).
 - script/msg_patches.json: message layout records (from tools/msgfix.py): "data" = 16-bit values in the layout
   scripts, "code" = the 16-bit immediate of an instruction (addiu reg, zero, n).
 """
@@ -49,5 +50,8 @@ def apply(log=print):
     n += m
     import sdsubs
     n += sdsubs.apply(d, va2off, log)
-    log("program: %d piece widths, %d message values" % (n - m, m))
+    m0 = n
+    import overlay
+    n += overlay.apply(d, va2off, log)
+    log("program: %d piece widths, %d message values" % (m0 - m, m))
     return bytes(d) if n else None
