@@ -65,3 +65,9 @@ here. Each says how to reverse it.
 19. **Published as a single fresh commit** on branch `main` (orphan branch, like Yamato game 4's decision 19):
    the older commits have the Windows user-folder path in an early CLAUDE.md. Local `master` keeps the full
    history; later releases are committed on `main`. Reverse: push master instead (would publish that path).
+20. **Movies untouched, English drawn over them by the program** (2026-12-24, user's concern about re-encoded movies
+   in the patch). Replaces the re-encoding in 13, 14 and 16 (their wording and JSON files are still used). On the
+   machine screen the panels are plain colours in whole 16x16 blocks: a black bar over the bottom 32 rows (48 where the
+   text needs it), blue card panels, dark red banner plates with thin gold lines, instead of the retouched
+   artwork of v1.0. Reverse: check out commit a6e9ef9 (v1.0) of tools/build.py and patches.py; the old movie
+   tools and work/movcache are kept.

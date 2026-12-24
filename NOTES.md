@@ -98,6 +98,16 @@ formats applies; their PS2 tools (tools/ps2, capture, run.py) and methods do.
 - SFD movies (MVCH*, GALLERY*, D3LOGO): MPEG-2 video only, no sound streams. All sound: 422 ADX + 40 ADX
   inside SE.ACX (BE count at 4, then BE offset/size pairs). work/sfdframes: frame sheets (tools/sfdframes.py).
 
+## English over the movies (tools/overlay.py; explained in its header)
+- Since v1.1 no movie is re-encoded (the section above describes the v1.0 way). tools/overlay_scan.py finds the
+  picture ranges (script/overlay.json); overlay.py puts code, fonts, text and tile space (about 145 KB) into program
+  code nothing can reach (tools/deadcode.py).
+- Players: pointers $4EA998 (0, 1 = machine screen 432x320, 2 = gallery/title 640x480). Player 0 has one picture
+  buffer: never draw into it; the address entries of the upload list (+0x90 + 0x60 per tile, column by column) are
+  pointed at our tiles. Players 1 and 2 have their own converted picture: we draw into that.
+- RenderWare's upload queue sends a list only at frame end (up to 33 ms later); entry type 0x42 counts a word down
+  once everything before it is sent (our "is it through" marker).
+
 ## Voices and the Sound Demo (tools/sdsubs.py, run.py voices:)
 - Sound channels: 6 objects, pointers at $4EA9B0. Channel +0x630 = clip number (-1 = named file), +0x10 busy,
   +0x650 file name ("BIN:054.adx", "BIN:gallary_138_rs.adx"). Play: FUN_001ff750 (formats "%.3d.adx" etc.).
