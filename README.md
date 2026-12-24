@@ -6,7 +6,7 @@ D3 Publisher 2007, SLPS-25746) for the Sony PlayStation 2, by **shadwolf-labs**.
 Sankyo's *CR Fever Captain Harlock* machine (Leiji Matsumoto's *Space Pirate Captain Harlock*): free play,
 study modes, data screens and a gallery of the machine's movies and voices.
 
-**Current version: 1.0** (8 December 2026). Download it from [Releases](../../releases/latest).
+**Current version: 1.1** (24 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
 
@@ -25,8 +25,9 @@ study modes, data screens and a gallery of the machine's movies and voices.
 - Memory-card and system messages, rewritten as whole English sentences; the health warning and the
   RenderWare notice at boot
 - The machine screen: speech captions, name plates, status labels, Arcadia Mode words, the theme-song lyrics
-- The movies: the burned-in dialogue subtitles (re-encoded in English in the same place), the character and
-  ship profile cards, and the big banners (KAKUHEN START!, CHANCE TIME, ARCADIA MODE ...)
+- The movies: the burned-in dialogue subtitles, the character and ship profile cards, and the big banners
+  (KAKUHEN START!, CHANCE TIME, ARCADIA MODE ...). The movie files themselves are untouched: the game draws the
+  English over them while they play
 - The gallery's Sound Demo: its voice lines played with nothing on screen; they now have English subtitles
 
 Character names use the usual English anime spellings (Harlock, Tochiro, Emeraldas, Yattaran, Mime ...).
@@ -38,7 +39,7 @@ The patch applies to the Redump image of the game (a DVD image, `.iso`, [redump.
 
 | Your copy (Redump) | Patch |
 |---|---|
-| `Hisshou Pachinko Pachi-Slot Kouryoku Series Vol. 9 - CR Fever Captain Harlock (Japan).iso` | `CR.Fever.Captain.Harlock.English.v1.0.xdelta` |
+| `Hisshou Pachinko Pachi-Slot Kouryoku Series Vol. 9 - CR Fever Captain Harlock (Japan).iso` | `CR.Fever.Captain.Harlock.English.v1.1.xdelta` |
 
 Apply it with [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) or another xdelta patcher. The
 patch refuses a file that is not the right image.
@@ -53,10 +54,10 @@ After patching (same size):
 
 | CRC32 | MD5 | SHA-1 |
 |---|---|---|
-| FB4A98F7 | 23b0978b3454d2f6dcbf3e61e32c70a7 | b15ea785935f6e50b1e581b82493e1e237471192 |
+| 9D10C977 | 4859f3758fcd9d7e444ab7b6e18ed6b2 | 3d70baf70b79050f4cc0b6be0d7d74183d1bd970 |
 
-The patched game is meant to run on a real PlayStation 2 (burned DVD or the usual loaders); it was tested in
-PCSX2. Only the contents of the game's files change: the disc layout and size stay those of the original.
+The patched game is meant to run on a real PlayStation 2 (burned DVD or the usual loaders); so far it was
+tested in PCSX2 only. Only the contents of the game's files change: the disc layout and size stay those of the original.
 
 ## Known limitations
 
@@ -72,7 +73,7 @@ The tools in [`tools/`](tools/) rebuild the translation from your own copy of th
 numpy; ffmpeg for the movies). No game data is included in this repository. Put the Redump `.iso` in the
 project folder under the name given in [`tools/game.py`](tools/game.py) and extract the disc and its MEDIA.BIN
 into `work/` as described in [`NOTES.md`](NOTES.md); `python -X utf8 tools/build.py` builds `test_j.iso`, and
-`python -X utf8 tools/release.py v1.0` makes the patch in `work/release/`.
+`python -X utf8 tools/release.py v1.1` makes the patch in `work/release/`.
 
 ## Credits
 
@@ -83,4 +84,7 @@ fan project, not affiliated with the rights holders. Please own the original gam
 
 ## Version history
 
-- **1.0** (2026-12-08): first release.
+- **1.1** (2026-12-24): the movies stay original; their English is now drawn over them by the game instead of being
+  part of re-encoded movies. The patch shrinks from 386 MB to 1.6 MB. Apply it to the original image, not to a
+  disc patched with 1.0.
+- **1.0** (2026-12-08): first release (patch withdrawn, replaced by 1.1).

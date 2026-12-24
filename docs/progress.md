@@ -1,6 +1,6 @@
 # Progress (Harlock)
 
-## 2026-12-24 - movies stay original, English drawn over them (candidate v1.1, not published)
+## 2026-12-24 - movies stay original, English drawn over them (released as v1.1)
 
 **Finished** (user: concerned about re-encoded movies in the patch; look at subtitles over the movies instead)
 - No movie is re-encoded or in the patch any more: all 126 formerly edited clips are byte-identical to the original
@@ -8,7 +8,8 @@
   (tools/overlay.py, DECISIONS 20).
 - Patch 1.58 MB (was 386 MB): work/release/CR.Fever.Captain.Harlock.English.v1.1.xdelta. Applied by our reader to
   the Redump image it gives test_j.iso exactly (CRC32 9D10C977, MD5 4859f3758fcd9d7e444ab7b6e18ed6b2, SHA-1
-  3d70baf70b79050f4cc0b6be0d7d74183d1bd970). Not yet tried with Delta Patcher.
+  3d70baf70b79050f4cc0b6be0d7d74183d1bd970). Delta Patcher 3 (hidden desktop, copy of the
+  .iso) gives the same MD5.
 - Checked in PCSX2: 15 save states with our text on screen (subtitles, character and ship cards, banners, bands;
   machine screens 1 and 2, gallery, long gallery movie, random clips cut off midway): 0 wrong pixels in our boxes.
   Dropped pictures: 0, and same running time as the original disc (4400, 1006, 1524, GALLERY0008/9). Sound Demo
@@ -24,8 +25,10 @@
 watched in the emulator; GALLERY0002 was run for 38 of its 140 s; saving to a memory card and jackpots in real
 play were not tried with this program.
 
-**Next**: the user looks at it; if approved, release v1.1 (README: version, checksums, patch name, "The movies"
-line) and decide about the v1.0 download, which still has re-encoded movie data.
+**Released** (user: "yes remove 1.0 and publish 1.1"): v1.1 on GitHub; the v1.0 patch file (386 MB, re-encoded movies)
+taken off its release, whose page points to v1.1.
+
+**Next**: feedback from the user / a real PS2; REVIEW_LOG.md and docs/PLAN.md milestones are out of date.
 
 ## 2026-12-08 (evening) - release v1.0
 
